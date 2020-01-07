@@ -3,7 +3,7 @@
 
 Name:      %{fontname}-fonts
 Version:   20120503
-Release:   18%{?dist}
+Release:   18%{?dist}.0.1
 Summary:   Free UCS Outline Fonts
 
 # Standard font exception
